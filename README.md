@@ -1,6 +1,6 @@
 # Hi there, I'm Prakash! 👋
 
-## 🚀 Data Engineer | ETL QA Engineer | Cloud Solutions Specialist
+## 🚀 Azure Data Factory | ETL QA Engineer | Cloud Solutions Specialist
 
 I'm passionate about building scalable data pipelines and creating insights that drive business decisions.
 
