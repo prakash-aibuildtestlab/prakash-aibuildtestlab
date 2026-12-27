@@ -2,7 +2,7 @@
 
 ## Senior QA / Test Lead | AI QA | LLM, RAG & Agentic AI Testing
 
-I am a Senior QA and Test Lead with 12+ years of experience across API, integration, data, ETL, UI and test automation.
+I am a QA Lead with 12+ years of experience across API, integration, data, ETL, UI and test automation.
 
 I am now applying that quality-engineering experience to AI systems—building and testing LLM applications, RAG pipelines, AI agents, multi-agent workflows and business automation solutions.
 
